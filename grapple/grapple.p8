@@ -6,12 +6,13 @@ __lua__
     scope:
 
             - one big room, 3-4 screens wide
-            - collect all coins as fast as possible, speedrun timer, 
+            - collect all coins as fast as possible, speedrun timer,
               save with cartdata()
-            - mechanic -> sideways grapple, once per airtime, 3 tiles, 
-              pulls you to ledge and hop on 
+            - mechanic -> sideways grapple, once per airtime, 3 tiles,
+              pulls you to ledge and hop on
             - art stays simple, 3 colours, no music, just sfx
               -> 'game feel' through particles, squash/stretch, shake etc.
+            - states: title, play, finish
 ]]
 
 function _init()
